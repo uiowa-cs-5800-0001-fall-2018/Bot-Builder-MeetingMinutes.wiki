@@ -1,1 +1,1 @@
-A service
+A service that echos back whatever the user sends to it
