@@ -4,3 +4,15 @@ Use Case: Allow customers of our website to create an appointment scheduling cha
 
 Block Examples:
 
+User Story Examples:
+  As a patient/customer
+  I want to see open appointment times
+  So that I can choose an open time that works for me
+
+  As a patient/customer
+  I want to receive appointment reminders
+  So that I don't miss my appointment
+
+  As a doctor
+  I want to see when a patient is scheduled
+  So that I can prepare for their appointment
