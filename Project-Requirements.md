@@ -6,3 +6,4 @@ Appointment Scheduling Chat-Bot Builder
 - Allow users to login to a personal page that stores custom made chat bots for editing/integration  
 - Allow creation of chat bots that ask for customer information such as name, address, phone, email, professional to meet with (i.e. which doctor, advisor, etc. they'd like to make an appointment with), primary reason for appointment, etc. 
 - Create a SMS or email gateway for this chatbot to send reminders to customers. 
+- Enable Live-chat option in chatbot to for agents to assist customers digitally or through online means.
