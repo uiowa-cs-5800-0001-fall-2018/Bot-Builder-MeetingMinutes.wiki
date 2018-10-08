@@ -1,1 +1,7 @@
 Appointment Scheduling Chat-Bot Builder  
+- Allow businesses to build appointment-scheduler chat bots using custom blocks  
+- Allow creation of chat bots by individuals with little to no prior programming experience (achieved using blocks)  
+- Allow creation of chat bots that interface with business' public calendar to show available appointment times  
+- Allow creation of chat bots that can send text and/or email reminders (use Twillo or a similar service)  
+- Allow users to login to a personal page that stores custom made chat bots for editing/integration  
+- Allow creation of chat bots that ask for customer information such as name, address, phone, email, professional to meet with (i.e. which doctor, advisor, etc. they'd like to make an appointment with), primary reason for appointment, etc.  
