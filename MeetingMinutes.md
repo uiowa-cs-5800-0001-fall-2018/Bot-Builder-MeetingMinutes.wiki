@@ -183,3 +183,11 @@ Rae: Working on http get/post blocks
 - [ ] Check out https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1 to get a better grasp of project structure/actions  
 - [ ] Think about how to guide users through integrations  
   
+# Meeting 25 October 2018  
+"Reading Documentation" Jira tickets up on the Jira site to provide some good resources for the IDEs, languages, concepts, etc. we're using  
+Meeting minutes will likely move to the "blockly bot" repository so we can have everything in one place  
+Same is true for other wiki pages, including a new one on some common Visual Studio stumbling blocks and basic troubleshooting  
+  
+### Action Items:  
+- [ ] Check out new Jira tickets  
+- [ ] Keep working on individual tasks (Harley: AWS lambdas, Callum: AWS, Rae: New "chat specific" and get/post blocks, Kevin/Sid: FB integration, Gaurav: Front-end, Sammy: looking into chat bot "side bar" APIs)  
