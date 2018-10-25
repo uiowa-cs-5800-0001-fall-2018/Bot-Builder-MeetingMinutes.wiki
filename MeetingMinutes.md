@@ -91,9 +91,14 @@ AWS for database things (or perhaps Now?)
 
 ### Action Items: 
 - [ ] Everyone look through Blockly intro (see link on Slack)  
-- [ ] Look at Scratch Chatbot example (see link on Slack)  
+- [ ] Look at Scratch Chatbot example: https://scratch.mit.edu/projects/120584554/#editor
+    https://codelabs.developers.google.com/codelabs/blockly-web/index.html?index=..%2F..%2Findex#0  
+    https://en.scratch-wiki.info/wiki/Creating_a_Chat_Bot  
+  
 - [ ] Add to the Project Requirements wiki page  
   
+
+
 # Meeting 8 October 2018  
 Harley has worked on creating custom SMS interfacing blocks as a proof of concept  
   - In Blockly (Blockly developer tools)  
